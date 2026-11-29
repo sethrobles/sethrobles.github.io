@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T21:28:25.485815+00:00",
+  "generated_at_utc": "2026-11-29T09:37:07.551367+00:00",
   "highlights": [
     {
       "label": "Weight moved",
@@ -48,12 +48,6 @@
       "value": "62h 28m",
       "detail": "69 runs",
       "icon": "run"
-    },
-    {
-      "label": "Day streak",
-      "value": "14",
-      "detail": "days in a row",
-      "icon": "calendar"
     },
     {
       "label": "Active this week",
