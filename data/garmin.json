@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T09:37:07.551367+00:00",
+  "generated_at_utc": "2026-11-29T21:31:16.367091+00:00",
   "highlights": [
     {
       "label": "Weight moved",
@@ -33,8 +33,8 @@
     },
     {
       "label": "Resting HR",
-      "value": "47",
-      "detail": "7-day avg 44",
+      "value": "41",
+      "detail": "7-day avg 43",
       "icon": "pulse"
     },
     {
@@ -50,14 +50,20 @@
       "icon": "run"
     },
     {
+      "label": "Day streak",
+      "value": "15",
+      "detail": "days in a row",
+      "icon": "calendar"
+    },
+    {
       "label": "Active this week",
-      "value": "4h 37m",
+      "value": "5h 26m",
       "detail": "workout time",
       "icon": "pulse"
     },
     {
       "label": "Workouts",
-      "value": "7",
+      "value": "8",
       "detail": "this week",
       "icon": "dumbbell"
     },
@@ -69,12 +75,22 @@
     },
     {
       "label": "2026 so far",
-      "value": "470.1 mi",
-      "detail": "201 workouts \u00b7 110h",
+      "value": "472.8 mi",
+      "detail": "202 workouts \u00b7 111h",
       "icon": "calendar"
     }
   ],
   "recent": [
+    {
+      "name": "San Francisco Soccer/Football",
+      "type": "soccer",
+      "start_date_local": "2026-11-28",
+      "distance_m": 4446.25,
+      "moving_time_s": 2950,
+      "pace_min_per_mi": null,
+      "calories": 290,
+      "url": "https://connect.garmin.com/modern/activity/25239295028"
+    },
     {
       "name": "Strength",
       "type": "strength_training",
@@ -94,16 +110,6 @@
       "pace_min_per_mi": 7.0419121048063005,
       "calories": 121,
       "url": "https://connect.garmin.com/modern/activity/25210484861"
-    },
-    {
-      "name": "HIIT",
-      "type": "hiit",
-      "start_date_local": "2026-11-26",
-      "distance_m": 0,
-      "moving_time_s": 1939,
-      "pace_min_per_mi": null,
-      "calories": 352,
-      "url": "https://connect.garmin.com/modern/activity/25210375096"
     }
   ]
 }
