@@ -1,19 +1,6 @@
 {
-  "generated_at_utc": "2026-12-05T10:28:27.599008+00:00",
+  "generated_at_utc": "2026-12-06T10:10:41.867997+00:00",
   "books": [
-    {
-      "id": "21252004",
-      "book_id": "480670",
-      "title": "When I Sing, Mountains Dance",
-      "author": "Irene Sol\u00e0, Mara Faye Lethem",
-      "cover_image_url": "https://assets.hardcover.app/books/480670/f6781b2c-6ed2-4f0d-a5ea-9f76c566db76.jpg",
-      "rating": null,
-      "date_read": "2026-11-28",
-      "status": "currently-reading",
-      "review_url": "https://hardcover.app/book/480670",
-      "pages": 216,
-      "isbn": null
-    },
     {
       "id": "19770595",
       "book_id": "29886",
@@ -25,6 +12,19 @@
       "status": "currently-reading",
       "review_url": "https://hardcover.app/book/29886",
       "pages": 231,
+      "isbn": null
+    },
+    {
+      "id": "21252004",
+      "book_id": "480670",
+      "title": "When I Sing, Mountains Dance",
+      "author": "Irene Sol\u00e0, Mara Faye Lethem",
+      "cover_image_url": "https://assets.hardcover.app/books/480670/f6781b2c-6ed2-4f0d-a5ea-9f76c566db76.jpg",
+      "rating": 4.0,
+      "date_read": "2026-12-06",
+      "status": "read",
+      "review_url": "https://hardcover.app/book/480670",
+      "pages": 216,
       "isbn": null
     },
     {
