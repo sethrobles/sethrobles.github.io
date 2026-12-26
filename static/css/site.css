@@ -506,6 +506,12 @@ ul ul {
     padding: 0 var(--gutter);
 }
 
+/* Same measure as .feed, so the intro and the Recent list share a left edge. */
+.hero-content {
+    max-width: var(--width-prose);
+    margin: 0 auto;
+}
+
 .hero-title {
     font-size: var(--text-4xl);
     margin-bottom: var(--space-3);
