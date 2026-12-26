@@ -501,10 +501,6 @@ ul ul {
 }
 
 .hero-container {
-    display: grid;
-    grid-template-columns: 1.15fr 0.85fr;
-    gap: var(--space-10);
-    align-items: center;
     max-width: var(--width-page);
     margin: 0 auto;
     padding: 0 var(--gutter);
@@ -530,31 +526,6 @@ ul ul {
     max-width: 52ch;
     margin-bottom: var(--space-6);
     color: var(--text-secondary);
-}
-
-.hero-image {
-    display: flex;
-    justify-content: center;
-}
-
-/* Wrapper shrink-wraps the portrait. */
-.hero-avatar {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.hero-photo {
-    width: 100%;
-    /* Scales continuously rather than snapping at a breakpoint; aspect-ratio
-       keeps the crop fixed so only max-width has to change. */
-    max-width: clamp(190px, 24vw, 300px);
-    aspect-ratio: 15 / 17;
-    height: auto;
-    object-fit: cover;
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-lg);
 }
 
 /* Homepage recent feed */
@@ -2007,15 +1978,9 @@ ul ul {
 
 /* ── §13  Responsive ─────────────────────────────────────────────────────── */
 
-/* The hero stays two-column down to the nav breakpoint; the columns tighten
-   rather than collapsing with the portrait still in tow. */
 @media (max-width: 900px) {
     :root {
-        --text-4xl: 2.5rem;   /* headline now lives in a narrower column */
-    }
-
-    .hero-container {
-        gap: var(--space-6);
+        --text-4xl: 2.5rem;
     }
 }
 
@@ -2024,16 +1989,6 @@ ul ul {
         --text-4xl: 2.25rem;
         --text-3xl: 1.875rem;
         --text-2xl: 1.5rem;
-    }
-
-    /* No room for a second column once the nav collapses, and stacking the
-       portrait just pushes the intro below the fold. */
-    .hero-container {
-        grid-template-columns: 1fr;
-    }
-
-    .hero-image {
-        display: none;
     }
 
     .navbar-toggle {
