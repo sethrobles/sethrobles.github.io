@@ -1,6 +1,12 @@
 {
-  "generated_at_utc": "2026-12-29T08:55:38.886576+00:00",
+  "generated_at_utc": "2026-12-29T21:00:54.023932+00:00",
   "highlights": [
+    {
+      "label": "Weight moved",
+      "value": "2,460 lb",
+      "detail": "this week \u00b7 407 reps",
+      "icon": "dumbbell"
+    },
     {
       "label": "Last week",
       "value": "4 workouts",
@@ -9,8 +15,8 @@
     },
     {
       "label": "Lifted in '26",
-      "value": "695,348 lb",
-      "detail": "77 sessions",
+      "value": "697,809 lb",
+      "detail": "78 sessions",
       "icon": "dumbbell"
     },
     {
@@ -21,7 +27,7 @@
     },
     {
       "label": "Resting HR",
-      "value": "44",
+      "value": "41",
       "detail": "7-day avg 44",
       "icon": "pulse"
     },
@@ -38,6 +44,18 @@
       "icon": "run"
     },
     {
+      "label": "Active this week",
+      "value": "55m",
+      "detail": "workout time",
+      "icon": "pulse"
+    },
+    {
+      "label": "Workouts",
+      "value": "1",
+      "detail": "this week",
+      "icon": "dumbbell"
+    },
+    {
       "label": "Longest run",
       "value": "52.5 mi",
       "detail": "Apr 25, 2026",
@@ -46,11 +64,21 @@
     {
       "label": "2026 so far",
       "value": "526.5 mi",
-      "detail": "227 workouts \u00b7 125h",
+      "detail": "228 workouts \u00b7 125h",
       "icon": "calendar"
     }
   ],
   "recent": [
+    {
+      "name": "Strength",
+      "type": "strength_training",
+      "start_date_local": "2026-12-29",
+      "distance_m": 0,
+      "moving_time_s": 3351,
+      "pace_min_per_mi": null,
+      "calories": 340,
+      "url": "https://connect.garmin.com/modern/activity/25546351345"
+    },
     {
       "name": "Clarksville - Base",
       "type": "running",
@@ -70,16 +98,6 @@
       "pace_min_per_mi": null,
       "calories": 1197,
       "url": "https://connect.garmin.com/modern/activity/25517376261"
-    },
-    {
-      "name": "Strength",
-      "type": "strength_training",
-      "start_date_local": "2026-12-25",
-      "distance_m": 0,
-      "moving_time_s": 1260,
-      "pace_min_per_mi": null,
-      "calories": 84,
-      "url": "https://connect.garmin.com/modern/activity/25506400038"
     }
   ]
 }
