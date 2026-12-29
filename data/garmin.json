@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-28T08:59:20.590480+00:00",
+  "generated_at_utc": "2026-12-28T23:36:09.410113+00:00",
   "highlights": [
     {
       "label": "Last week",
@@ -21,7 +21,7 @@
     },
     {
       "label": "Resting HR",
-      "value": "46",
+      "value": "44",
       "detail": "7-day avg 44",
       "icon": "pulse"
     },
