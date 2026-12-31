@@ -558,71 +558,30 @@ ul ul {
     padding: var(--space-10) 0 var(--space-8);
 }
 
-/* Text takes the bulk of the width; collapses at 860px, below which
-   side-by-side squeezes the measure too tight to read. */
+/* Kept for screen readers and search, not shown. */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+/* One centred column at the reading measure. */
 .me-header {
-    display: grid;
-    grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.5fr);
-    gap: var(--space-10);
-    align-items: start;
-}
-
-.me-portrait {
-    display: flex;
-    justify-content: center;
-}
-
-.me-photo {
-    width: 100%;
-    max-width: clamp(200px, 26vw, 320px);
-    aspect-ratio: 15 / 17;
-    height: auto;
-    object-fit: cover;
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-lg);
+    max-width: var(--width-prose);
+    margin: 0 auto;
 }
 
 .me-header .section-lede {
     margin-bottom: var(--space-5);
 }
 
-/* Portrait leads, then prose takes the full width back. */
-@media (max-width: 860px) {
-    .me-header {
-        grid-template-columns: 1fr;
-        gap: var(--space-6);
-    }
-
-    .me-header-text {
-        order: 2;
-    }
-
-    .me-portrait {
-        order: 1;
-        justify-content: flex-start;
-    }
-
-    .me-photo {
-        max-width: 220px;
-    }
-}
-
 .section-lede {
     font-family: var(--font-display);
     font-size: var(--text-xl);
     color: var(--accent);
-}
-
-.me-prose {
-    max-width: var(--width-prose);
-    font-size: var(--text-lg);
-    line-height: var(--leading-body);
-    color: var(--text-secondary);
-}
-
-.me-prose p + p {
-    margin-top: var(--space-4);
 }
 
 .me-hobbies {
@@ -2080,10 +2039,6 @@ ul ul {
     .home-feed,
     .me-hobbies {
         padding: var(--space-8) 0;
-    }
-
-    .me-header {
-        gap: var(--space-6);
     }
 
     .markdown-content {
