@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-30T08:47:34.879702+00:00",
+  "generated_at_utc": "2026-12-31T18:19:17.690749+00:00",
   "highlights": [
     {
       "label": "Weight moved",
-      "value": "2,460 lb",
-      "detail": "this week \u00b7 407 reps",
+      "value": "14,860 lb",
+      "detail": "this week \u00b7 596 reps",
       "icon": "dumbbell"
     },
     {
@@ -15,8 +15,8 @@
     },
     {
       "label": "Lifted in '26",
-      "value": "697,809 lb",
-      "detail": "78 sessions",
+      "value": "710,209 lb",
+      "detail": "79 sessions",
       "icon": "dumbbell"
     },
     {
@@ -27,31 +27,37 @@
     },
     {
       "label": "Resting HR",
-      "value": "41",
+      "value": "47",
       "detail": "7-day avg 44",
       "icon": "pulse"
     },
     {
       "label": "Longest workout",
       "value": "2h",
-      "detail": "Wrestling \u00b7 4 days ago",
+      "detail": "Wrestling \u00b7 5 days ago",
       "icon": "run"
     },
     {
       "label": "Run time '26",
-      "value": "70h 52m",
-      "detail": "79 runs",
+      "value": "71h 30m",
+      "detail": "80 runs",
       "icon": "run"
     },
     {
+      "label": "Day streak",
+      "value": "3",
+      "detail": "days in a row",
+      "icon": "calendar"
+    },
+    {
       "label": "Active this week",
-      "value": "55m",
+      "value": "2h 15m",
       "detail": "workout time",
       "icon": "pulse"
     },
     {
       "label": "Workouts",
-      "value": "1",
+      "value": "3",
       "detail": "this week",
       "icon": "dumbbell"
     },
@@ -63,12 +69,32 @@
     },
     {
       "label": "2026 so far",
-      "value": "526.5 mi",
-      "detail": "228 workouts \u00b7 125h",
+      "value": "530.9 mi",
+      "detail": "230 workouts \u00b7 126h",
       "icon": "calendar"
     }
   ],
   "recent": [
+    {
+      "name": "Strength",
+      "type": "strength_training",
+      "start_date_local": "2026-12-31",
+      "distance_m": 0,
+      "moving_time_s": 2512,
+      "pace_min_per_mi": null,
+      "calories": 267,
+      "url": "https://connect.garmin.com/modern/activity/25569207062"
+    },
+    {
+      "name": "Clarksville - Base",
+      "type": "running",
+      "start_date_local": "2026-12-30",
+      "distance_m": 7222.669921875,
+      "moving_time_s": 2295,
+      "pace_min_per_mi": 8.522783910360364,
+      "calories": 524,
+      "url": "https://connect.garmin.com/modern/activity/25558525782"
+    },
     {
       "name": "Strength",
       "type": "strength_training",
@@ -78,26 +104,6 @@
       "pace_min_per_mi": null,
       "calories": 340,
       "url": "https://connect.garmin.com/modern/activity/25546351345"
-    },
-    {
-      "name": "Clarksville - Base",
-      "type": "running",
-      "start_date_local": "2026-12-27",
-      "distance_m": 8099.85009765625,
-      "moving_time_s": 2556,
-      "pace_min_per_mi": 8.464092936712214,
-      "calories": 587,
-      "url": "https://connect.garmin.com/modern/activity/25527378747"
-    },
-    {
-      "name": "Wrestling",
-      "type": "running",
-      "start_date_local": "2026-12-26",
-      "distance_m": 0,
-      "moving_time_s": 7200,
-      "pace_min_per_mi": null,
-      "calories": 1197,
-      "url": "https://connect.garmin.com/modern/activity/25517376261"
     }
   ]
 }
